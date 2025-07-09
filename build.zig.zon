@@ -65,10 +65,9 @@
         //    // actually used.
         //    .lazy = false,
         //},
-        // TODO: Zig 0.14 support has not been merged to zigimg/zigimg yet.
         .zigimg = .{
-            .url = "https://github.com/TUSF/zigimg/archive/7e098bf6be568cb8bd659397c2d5c291893095bc.tar.gz",
-            .hash = "1220e3f7a6ab3d53eabe4723290a665628efc3fe94e85baa854450fc9a5e8528a74e",
+            .url = "https://github.com/zigimg/zigimg/archive/7144f698850afd968fa87e04b95343d819912a33.tar.gz",
+            .hash = "zigimg-0.1.0-8_eo2h6XEgAR6UkBiCtWECcml0gtx0oIXE3MX7sPCZof",
         },
     },
 
