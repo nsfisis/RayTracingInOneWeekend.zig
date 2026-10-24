@@ -11,4 +11,4 @@ build: fmt
 
 .PHONY: fmt
 fmt:
-	@zig fmt .
+	@zig fmt --exclude zig-out --exclude zig-pkg .
