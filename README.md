@@ -7,11 +7,11 @@ https://raytracing.github.io/books/RayTracingInOneWeekend.html
 # How to Build
 
 ```
-$ make build
+$ just build
 ```
 
 # How to Run
 
 ```
-$ make
+$ just
 ```
